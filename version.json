@@ -1,7 +1,9 @@
 {
-    "version": "1.1.2",
-    "play": "1.1.2",
+    "version": "1.1.3",
+    "play": "1.1.3",
+    "ios": "",
     "url": "https://github.com/mustavern/mustavern.github.io/releases/latest",
-    "novedades": "Novedades de esta versión:\n- Nuevo modo TORNEOS por parejas, con bote de monedas.\n- Puedes seguir jugando mientras esperas a que empiece tu torneo.\n- Mejoras y arreglos.",
-    "obligatoria": true
+    "novedades": "Novedades de esta versión:\n- Tus frases rápidas: elige las 5 que más usas (botón FRASES de la mesa).\n- Cartas más grandes y nueva animación al enseñar las manos.\n- Toca la foto de un jugador para ver su perfil, añadirlo como amigo o bloquearlo.\n- La ruleta de cofres, ahora en el menú principal.\n- Ranked va por temporadas: invierno, primavera, verano y otoño.\n- Puedes borrar tu cuenta desde Ajustes > Cuenta.\n- Mejoras y arreglos.",
+    "obligatoria": true,
+    "anuncios": "pausa"
 }
