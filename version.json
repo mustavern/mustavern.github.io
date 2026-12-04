@@ -1,7 +1,7 @@
 {
     "version": "1.1.4",
     "play": "1.1.4",
-    "ios": "",
+    "ios": "1.1.4",
     "url": "https://github.com/mustavern/mustavern.github.io/releases/latest",
     "novedades": "Novedades de esta versión:\n- Partidas más igualadas: rivales más acordes a tu nivel.\n- Pasos de la Ruta y puntos de Ranked ajustados según tu liga.\n- Cofres sorpresa con ruleta.\n- El mazo, ahora en la mesa: ves cuántas cartas quedan.\n- Mejoras y arreglos.",
     "obligatoria": true,
