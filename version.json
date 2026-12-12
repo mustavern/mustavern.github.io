@@ -1,9 +1,9 @@
 {
-    "version": "1.1.4",
-    "play": "1.1.4",
+    "version": "1.2.0",
+    "play": "1.2.0",
     "ios": "1.1.4",
     "url": "https://github.com/mustavern/mustavern.github.io/releases/latest",
-    "novedades": "Novedades de esta versión:\n- Partidas más igualadas: rivales más acordes a tu nivel.\n- Pasos de la Ruta y puntos de Ranked ajustados según tu liga.\n- Cofres sorpresa con ruleta.\n- El mazo, ahora en la mesa: ves cuántas cartas quedan.\n- Mejoras y arreglos.",
+    "novedades": "Novedades de esta versión:\n- ¡Nuevo! El Portal: islas flotantes con tabernas donde pagas una entrada y, si ganas, te llevas el doble.\n- Estrellas con premios por el mapa del Portal: monedas, fragmentos, gemas y cofres.\n- Partidas más ágiles: se canta y se descarta a la vez.\n- Ranked a una sola partida hasta Oro.\n- Frases de la mesa más fáciles de usar, en pestañas.\n- Partidas amistosas con tu peña y solicitudes de amistad que ya llegan siempre.\n- Mejoras y arreglos.",
     "obligatoria": true,
     "anuncios": "pausa"
 }
