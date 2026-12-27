@@ -1,9 +1,9 @@
 {
-    "version": "1.2.1",
-    "play": "1.2.1",
-    "ios": "1.2.1",
+    "version": "1.2.2",
+    "play": "1.2.2",
+    "ios": "1.2.2",
     "url": "https://github.com/mustavern/mustavern.github.io/releases/latest",
-    "novedades": "Novedades de esta versión:\n- ¡La isla de las gemas ya está abierta en el Portal!\n- Racha del Portal: gana 3 mesas seguidas y llévate un cofre.\n- Regalo de Navidad y Reyes: una estrella especial cada día en el Portal, hasta el 6 de enero.\n- Misiones diarias nuevas del Portal.\n- El juego se mueve más fluido y estrena letra y animaciones.\n- Mejoras y arreglos.",
+    "novedades": "Novedades de esta versión:\n- Vuelven los vídeos con premio, también en iPhone: ruleta, cofres y mucho más.\n- Ruleta nueva: con un vídeo la giras, y con el segundo y el tercero se transforma y da premios mejores.\n- La isla de las gemas y la racha del Portal, con cofre de regalo cada 3 victorias seguidas.\n- Regalo de Navidad y Reyes: una estrella especial cada día en el Portal, hasta el 6 de enero.\n- Mejoras y arreglos.",
     "obligatoria": true,
     "anuncios": "pausa",
     "anuncios122": "si"
